@@ -19,7 +19,8 @@ The analysis is done using Python and basic statistical techniques to help make 
 
 ## Tools Used
 - Python  
-- Pandas, NumPy  
+- Pandas 
+- NumPy  
 - statsmodels  
 
 ---
