@@ -1,14 +1,33 @@
-# Analyze A/B Test Results 
+# A/B Test Analysis using Python
 
-## Introduction for the project 
-  
-  The goal of this project is to support decision making for an e-commerce company by analyzing the results of an A/B test. 
-  The company needs to decide whether they should implement the new version of their web page or keep the old page, or 
-  perhaps run the experiment longer to make their decision.
+## About the Project
+This project focuses on analyzing the results of an A/B test conducted for an e-commerce website. The goal is to understand whether a new version of a webpage performs better than the existing one, or if the company should continue with the current version.
 
+The analysis is done using Python and basic statistical techniques to help make a data-driven decision instead of relying on assumptions.
 
-## Outline of analysis
-* Assessed the data, and made decisions about dealing with duplicates, and mismatched values.
-* Performed probability computations, hypothesis testing and logistic regression on the data using Pandas, Numpy, and the statsmodels module in Python.
-* Made recommendations backed by statistical inferences for deciding the web page version and documented limitations of the analysis
+---
 
+## What I Did
+- Explored the dataset and cleaned it by handling duplicates and mismatched values
+- Compared control and variant groups using probability calculations
+- Performed hypothesis testing to check if the observed differences were statistically significant
+- Used logistic regression to further analyze the impact of the new webpage
+- Interpreted the results and provided recommendations based on statistical evidence
+- Noted assumptions and limitations of the analysis
+
+---
+
+## Tools Used
+- Python  
+- Pandas, NumPy  
+- statsmodels  
+
+---
+
+## Conclusion
+Based on the analysis, the results help decide whether the new webpage version should be implemented or if sticking with the old version makes more sense. The project demonstrates how A/B testing and statistics can be used to support real-world product decisions.
+
+---
+
+## Author
+Hemanth Kumar Polisetti
